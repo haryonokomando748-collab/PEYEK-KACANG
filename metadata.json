@@ -1,0 +1,6 @@
+{
+  "name": "Keriping – Link Status & Order Peyek Kacang",
+  "description": "Halaman link klik untuk status WhatsApp dan pengelolaan tautan toko Keriping Peyek Kacang Home Made.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
